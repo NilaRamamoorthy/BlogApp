@@ -30,7 +30,7 @@ urlpatterns = [
     path('api/auth/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
 
     # Optional root
-    path('', lambda request: JsonResponse({"message": "API is working"})),
+    # path('', lambda request: JsonResponse({"message": "API is working"})),
 ]
 
 if settings.DEBUG:
